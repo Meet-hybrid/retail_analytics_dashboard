@@ -1,0 +1,91 @@
+transaction_id,date,agent_id,agent_name,region,product_category,product_name,units_sold,unit_price,discount_pct,customer_id,customer_type
+TXN001,2024-01-03,AGT01,Alice Mensah,Lagos,Smartphones,iPhone 14,2,450000,5,C001,Corporate
+TXN002,2024-01-05,AGT02,Bola Adeyemi,Abuja,Accessories,Samsung Earbuds,5,35000,0,C002,Individual
+TXN003,2024-01-07,AGT03,Chidi Okafor,Port Harcourt,Data Devices,MiFi Router,3,28000,10,C003,SME
+TXN004,2024-01-09,AGT01,Alice Mensah,Lagos,Smartphones,Samsung S23,1,380000,0,C004,Individual
+TXN005,2024-01-11,AGT04,Dayo Falola,Ibadan,SIM Cards,Prepaid SIM,20,500,0,C005,Individual
+TXN006,2024-01-12,AGT02,Bola Adeyemi,Abuja,Smartphones,Tecno Camon 20,4,120000,5,C006,Corporate
+TXN007,2024-01-14,AGT05,Emeka Eze,Enugu,Accessories,Phone Cases,15,3500,0,C007,Individual
+TXN008,2024-01-15,AGT03,Chidi Okafor,Port Harcourt,Data Devices,4G Router,2,45000,10,C008,SME
+TXN009,2024-01-17,AGT01,Alice Mensah,Lagos,Smartphones,iPhone 13,3,320000,8,C009,Corporate
+TXN010,2024-01-19,AGT06,Fatima Bello,Kano,SIM Cards,Corporate SIM Bundle,50,800,15,C010,Corporate
+TXN011,2024-01-21,AGT04,Dayo Falola,Ibadan,Accessories,Bluetooth Speaker,6,18000,0,C011,Individual
+TXN012,2024-01-22,AGT02,Bola Adeyemi,Abuja,Data Devices,Pocket WiFi,4,22000,5,C012,SME
+TXN013,2024-01-24,AGT05,Emeka Eze,Enugu,Smartphones,Infinix Hot 30,7,95000,0,C013,Individual
+TXN014,2024-01-25,AGT06,Fatima Bello,Kano,Smartphones,Samsung A54,3,185000,5,C014,Corporate
+TXN015,2024-01-28,AGT03,Chidi Okafor,Port Harcourt,Accessories,Screen Protectors,25,1500,0,C015,Individual
+TXN016,2024-02-01,AGT01,Alice Mensah,Lagos,Smartphones,iPhone 14 Pro,1,650000,0,C016,Corporate
+TXN017,2024-02-03,AGT07,Grace Nwosu,Benin,Data Devices,Home Broadband,2,55000,10,C017,SME
+TXN018,2024-02-05,AGT02,Bola Adeyemi,Abuja,SIM Cards,Prepaid SIM,30,500,0,C018,Individual
+TXN019,2024-02-07,AGT06,Fatima Bello,Kano,Smartphones,Tecno Spark 10,8,78000,0,C019,Individual
+TXN020,2024-02-09,AGT04,Dayo Falola,Ibadan,Accessories,Power Bank,10,12000,5,C020,Individual
+TXN021,2024-02-11,AGT01,Alice Mensah,Lagos,Data Devices,5G Router,1,85000,0,C021,Corporate
+TXN022,2024-02-13,AGT05,Emeka Eze,Enugu,Smartphones,iPhone 12,2,280000,10,C022,Individual
+TXN023,2024-02-15,AGT03,Chidi Okafor,Port Harcourt,SIM Cards,Corporate SIM Bundle,40,800,10,C023,Corporate
+TXN024,2024-02-17,AGT07,Grace Nwosu,Benin,Smartphones,Samsung A34,5,145000,5,C024,SME
+TXN025,2024-02-19,AGT06,Fatima Bello,Kano,Accessories,Wireless Charger,8,9500,0,C025,Individual
+TXN026,2024-02-21,AGT02,Bola Adeyemi,Abuja,Smartphones,Xiaomi 13T,2,220000,0,C026,Corporate
+TXN027,2024-02-23,AGT08,Hassan Musa,Kaduna,Data Devices,MiFi Router,5,28000,0,C027,SME
+TXN028,2024-02-25,AGT04,Dayo Falola,Ibadan,Smartphones,Infinix Zero,3,110000,5,C028,Individual
+TXN029,2024-02-27,AGT01,Alice Mensah,Lagos,SIM Cards,Prepaid SIM,25,500,0,C029,Individual
+TXN030,2024-02-28,AGT05,Emeka Eze,Enugu,Accessories,Earphones,12,5500,0,C030,Individual
+TXN031,2024-03-02,AGT03,Chidi Okafor,Port Harcourt,Smartphones,Samsung S23 FE,2,250000,5,C031,Corporate
+TXN032,2024-03-04,AGT08,Hassan Musa,Kaduna,Smartphones,Tecno Camon 20,6,120000,0,C032,Individual
+TXN033,2024-03-06,AGT06,Fatima Bello,Kano,Data Devices,4G Router,3,45000,8,C033,SME
+TXN034,2024-03-08,AGT07,Grace Nwosu,Benin,SIM Cards,Corporate SIM Bundle,60,800,15,C034,Corporate
+TXN035,2024-03-10,AGT01,Alice Mensah,Lagos,Smartphones,iPhone 15,2,750000,0,C035,Corporate
+TXN036,2024-03-12,AGT02,Bola Adeyemi,Abuja,Accessories,Smart Watch,3,45000,5,C036,Individual
+TXN037,2024-03-14,AGT04,Dayo Falola,Ibadan,Data Devices,Home Broadband,2,55000,0,C037,SME
+TXN038,2024-03-16,AGT05,Emeka Eze,Enugu,Smartphones,Samsung A14,10,85000,0,C038,Individual
+TXN039,2024-03-18,AGT08,Hassan Musa,Kaduna,Accessories,Phone Cases,20,3500,0,C039,Individual
+TXN040,2024-03-20,AGT03,Chidi Okafor,Port Harcourt,Smartphones,Xiaomi Redmi,4,95000,5,C040,Individual
+TXN041,2024-03-22,AGT06,Fatima Bello,Kano,SIM Cards,Prepaid SIM,35,500,0,C041,Individual
+TXN042,2024-03-24,AGT07,Grace Nwosu,Benin,Smartphones,Tecno Phantom,1,195000,0,C042,Corporate
+TXN043,2024-03-26,AGT01,Alice Mensah,Lagos,Accessories,Bluetooth Speaker,5,18000,0,C043,Individual
+TXN044,2024-03-28,AGT02,Bola Adeyemi,Abuja,Data Devices,Pocket WiFi,6,22000,5,C044,SME
+TXN045,2024-03-30,AGT08,Hassan Musa,Kaduna,Smartphones,Samsung A54,2,185000,0,C045,Corporate
+TXN046,2024-04-02,AGT04,Dayo Falola,Ibadan,Smartphones,iPhone 14,1,450000,0,C046,Corporate
+TXN047,2024-04-04,AGT05,Emeka Eze,Enugu,SIM Cards,Corporate SIM Bundle,45,800,10,C047,Corporate
+TXN048,2024-04-06,AGT03,Chidi Okafor,Port Harcourt,Accessories,Power Bank,8,12000,0,C048,Individual
+TXN049,2024-04-08,AGT06,Fatima Bello,Kano,Smartphones,Infinix Hot 30,9,95000,5,C049,Individual
+TXN050,2024-04-10,AGT07,Grace Nwosu,Benin,Data Devices,5G Router,2,85000,0,C050,SME
+TXN051,2024-04-12,AGT08,Hassan Musa,Kaduna,Smartphones,Tecno Camon 20,5,120000,0,C051,Individual
+TXN052,2024-04-14,AGT01,Alice Mensah,Lagos,Data Devices,MiFi Router,4,28000,5,C052,SME
+TXN053,2024-04-16,AGT02,Bola Adeyemi,Abuja,Smartphones,Samsung S23,1,380000,0,C053,Corporate
+TXN054,2024-04-18,AGT04,Dayo Falola,Ibadan,Accessories,Wireless Charger,12,9500,0,C054,Individual
+TXN055,2024-04-20,AGT05,Emeka Eze,Enugu,Smartphones,Xiaomi 13T,2,220000,5,C055,Corporate
+TXN056,2024-04-22,AGT03,Chidi Okafor,Port Harcourt,SIM Cards,Prepaid SIM,40,500,0,C056,Individual
+TXN057,2024-04-24,AGT07,Grace Nwosu,Benin,Smartphones,Samsung A34,4,145000,0,C057,SME
+TXN058,2024-04-26,AGT06,Fatima Bello,Kano,Accessories,Screen Protectors,30,1500,0,C058,Individual
+TXN059,2024-04-28,AGT08,Hassan Musa,Kaduna,Data Devices,4G Router,2,45000,0,C059,SME
+TXN060,2024-04-30,AGT01,Alice Mensah,Lagos,Smartphones,iPhone 14 Pro Max,1,780000,0,C060,Corporate
+TXN061,2024-05-02,AGT02,Bola Adeyemi,Abuja,Smartphones,Samsung A54,3,185000,5,C061,Corporate
+TXN062,2024-05-04,AGT05,Emeka Eze,Enugu,Data Devices,Home Broadband,3,55000,10,C062,SME
+TXN063,2024-05-06,AGT04,Dayo Falola,Ibadan,Smartphones,Infinix Zero,5,110000,0,C063,Individual
+TXN064,2024-05-08,AGT03,Chidi Okafor,Port Harcourt,Accessories,Smart Watch,2,45000,0,C064,Individual
+TXN065,2024-05-10,AGT07,Grace Nwosu,Benin,SIM Cards,Corporate SIM Bundle,55,800,15,C065,Corporate
+TXN066,2024-05-12,AGT06,Fatima Bello,Kano,Smartphones,iPhone 13,1,320000,0,C066,Corporate
+TXN067,2024-05-14,AGT08,Hassan Musa,Kaduna,Accessories,Earphones,18,5500,0,C067,Individual
+TXN068,2024-05-16,AGT01,Alice Mensah,Lagos,Data Devices,Pocket WiFi,5,22000,0,C068,SME
+TXN069,2024-05-18,AGT02,Bola Adeyemi,Abuja,Smartphones,Tecno Spark 10,10,78000,0,C069,Individual
+TXN070,2024-05-20,AGT05,Emeka Eze,Enugu,Accessories,Bluetooth Speaker,7,18000,5,C070,Individual
+TXN071,2024-05-22,AGT04,Dayo Falola,Ibadan,Smartphones,Samsung A14,8,85000,0,C071,Individual
+TXN072,2024-05-24,AGT03,Chidi Okafor,Port Harcourt,Data Devices,5G Router,1,85000,0,C072,Corporate
+TXN073,2024-05-26,AGT07,Grace Nwosu,Benin,Smartphones,Xiaomi Redmi,6,95000,5,C073,Individual
+TXN074,2024-05-28,AGT06,Fatima Bello,Kano,SIM Cards,Prepaid SIM,45,500,0,C074,Individual
+TXN075,2024-05-30,AGT08,Hassan Musa,Kaduna,Smartphones,Samsung S23 FE,1,250000,0,C075,Corporate
+TXN076,2024-06-02,AGT01,Alice Mensah,Lagos,Accessories,Power Bank,8,12000,0,C076,Individual
+TXN077,2024-06-04,AGT02,Bola Adeyemi,Abuja,Smartphones,iPhone 15,1,750000,0,C077,Corporate
+TXN078,2024-06-06,AGT04,Dayo Falola,Ibadan,Data Devices,MiFi Router,6,28000,5,C078,SME
+TXN079,2024-06-08,AGT05,Emeka Eze,Enugu,Smartphones,Tecno Camon 20,5,120000,0,C079,Individual
+TXN080,2024-06-10,AGT03,Chidi Okafor,Port Harcourt,Accessories,Wireless Charger,10,9500,0,C080,Individual
+TXN081,2024-06-12,AGT07,Grace Nwosu,Benin,Smartphones,Samsung A54,2,185000,5,C081,Corporate
+TXN082,2024-06-14,AGT06,Fatima Bello,Kano,Data Devices,4G Router,4,45000,0,C082,SME
+TXN083,2024-06-16,AGT08,Hassan Musa,Kaduna,SIM Cards,Corporate SIM Bundle,70,800,20,C083,Corporate
+TXN084,2024-06-18,AGT01,Alice Mensah,Lagos,Smartphones,Samsung S23,2,380000,5,C084,Corporate
+TXN085,2024-06-20,AGT02,Bola Adeyemi,Abuja,Accessories,Phone Cases,22,3500,0,C085,Individual
+TXN086,2024-06-22,AGT05,Emeka Eze,Enugu,Smartphones,Infinix Hot 30,11,95000,0,C086,Individual
+TXN087,2024-06-24,AGT04,Dayo Falola,Ibadan,SIM Cards,Prepaid SIM,50,500,0,C087,Individual
+TXN088,2024-06-26,AGT03,Chidi Okafor,Port Harcourt,Smartphones,Xiaomi 13T,3,220000,5,C088,Corporate
+TXN089,2024-06-28,AGT07,Grace Nwosu,Benin,Accessories,Smart Watch,4,45000,0,C089,Individual
+TXN090,2024-06-30,AGT08,Hassan Musa,Kaduna,Smartphones,Tecno Phantom,2,195000,0,C090,Corporate
